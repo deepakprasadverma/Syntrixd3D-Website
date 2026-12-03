@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparent Pricing | Syntrix Creative Agency - Hazaribagh</title>
+  <meta name="description" content="Transparent, upfront pricing for high-performance websites, mobile apps, branding, and digital marketing from Syntrix Technologies, Hazaribagh, Jharkhand.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+
+  <!-- Ambient Glow -->
+  <div class="bg-glow-container">
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
+      <div>
+        <span class="badge">TRANSPARENT PRICING</span>
+        Zero hidden charges. Transparent quotes with clear milestones from our <strong>Hazaribagh, Jharkhand HQ</strong>.
+      </div>
+      <div>
+        <span>Direct Desk: <strong>+91 91234 56789</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          <span>Syntrix</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="work.html" class="nav-link">Work</a></li>
+          <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-dropdown">
+            <a href="#" class="nav-link">Assets <span>▾</span></a>
+            <div class="dropdown-menu">
+              <a href="seo-checker.html" class="dropdown-item">
+                <div class="dropdown-title">Free SEO Checker <span>⚡</span></div>
+                <div class="dropdown-desc">Audit page speed and search rankings.</div>
+              </a>
+              <a href="invoice-generator.html" class="dropdown-item">
+                <div class="dropdown-title">Free Invoice Generator <span>⚡</span></div>
+                <div class="dropdown-desc">Create professional PDF invoices.</div>
+              </a>
+            </div>
+          </li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn btn-primary open-project-modal">Start a Project ↗</button>
+          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="modal-backdrop">
+    <div class="modal-content" style="max-width: 380px;">
+      <button id="closeDrawer" class="modal-close">&times;</button>
+      <div style="margin-bottom: 2rem;">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          <span>Syntrix</span>
+        </a>
+      </div>
+      <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.25rem;">
+        <li><a href="services.html" class="nav-link" style="font-size: 1.1rem;">Services</a></li>
+        <li><a href="work.html" class="nav-link" style="font-size: 1.1rem;">Our Work</a></li>
+        <li><a href="pricing.html" class="nav-link" style="font-size: 1.1rem;">Pricing</a></li>
+        <li><a href="about.html" class="nav-link" style="font-size: 1.1rem;">About Syntrix</a></li>
+        <li><a href="seo-checker.html" class="nav-link" style="font-size: 1.1rem;">Free SEO Checker</a></li>
+        <li><a href="invoice-generator.html" class="nav-link" style="font-size: 1.1rem;">Free Invoice Maker</a></li>
+        <li><a href="contact.html" class="nav-link" style="font-size: 1.1rem;">Contact Us</a></li>
+      </ul>
+      <div style="margin-top: 2rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">
+        <button class="btn btn-accent open-project-modal" style="width: 100%;">Start a Project</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Hero -->
+  <section class="hero-section" style="padding-bottom: 2rem;">
+    <div class="container">
+      <div class="hero-pill">
+        <span class="dot"></span>
+        <span>Transparent & Value-Driven</span>
+      </div>
+
+      <h1 class="hero-title">
+        Clear Pricing. <span class="gradient-text">Exceptional Value.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Unlike traditional agencies that obscure costs with opaque retainers, we price every project transparently based on actual resources, timeline, and measurable outcome.
+      </p>
+
+      <!-- Category Switcher Tabs -->
+      <div class="pricing-tabs" style="margin-top: 2rem;">
+        <button class="pricing-tab-btn active" data-category="web">Website Development</button>
+        <button class="pricing-tab-btn" data-category="ecommerce">E-Commerce & Landing</button>
+        <button class="pricing-tab-btn" data-category="marketing">Marketing & Paid Ads</button>
+        <button class="pricing-tab-btn" data-category="branding">Branding & Identity</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Packages Grid Section -->
+  <section class="section-padding" style="padding-top: 1rem;">
+    <div class="container">
+      
+      <!-- Category 1: Websites -->
+      <div id="cat-web" class="pricing-cards-grid pricing-category-view">
+        <!-- Starter -->
+        <div class="pricing-card">
+          <h3 class="plan-title">Starter Website</h3>
+          <p class="plan-desc">A polished, rapid starting point for emerging businesses that need immediate digital credibility.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>6,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Up to 5 custom styled pages</li>
+            <li>✓ Modern responsive UI (Mobile & Desktop)</li>
+            <li>✓ Free domain & high-speed hosting (1 yr)</li>
+            <li>✓ Direct WhatsApp & lead contact form</li>
+            <li>✓ Social media handles integration</li>
+            <li>✓ Basic on-page SEO & meta tags</li>
+            <li>✓ 2 complete revision rounds</li>
+            <li>✓ 5–7 days guaranteed delivery</li>
+          </ul>
+          <button class="btn btn-glass open-project-modal">Get Started →</button>
+        </div>
+
+        <!-- Business (Popular) -->
+        <div class="pricing-card popular">
+          <div class="popular-badge">RECOMMENDED FOR BUSINESSES</div>
+          <h3 class="plan-title">Business Flagship</h3>
+          <p class="plan-desc">A complete business powerhouse engineered to generate qualified inbound leads and dominate search results.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>14,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Up to 10 bespoke designed pages</li>
+            <li>✓ Premium micro-interactions & modern animations</li>
+            <li>✓ Free domain & ultra-fast SSD hosting (1 yr)</li>
+            <li>✓ High-converting lead capture funnels</li>
+            <li>✓ WhatsApp floating action & CRM integration</li>
+            <li>✓ Advanced technical SEO & speed tuning</li>
+            <li>✓ Google Analytics 4 & Search Console setup</li>
+            <li>✓ Dynamic blog / articles architecture</li>
+            <li>✓ 3 revision rounds</li>
+            <li>✓ 7–12 days delivery</li>
+          </ul>
+          <button class="btn btn-accent open-project-modal">Choose Business →</button>
+        </div>
+
+        <!-- Premium Enterprise -->
+        <div class="pricing-card">
+          <h3 class="plan-title">Premium Enterprise</h3>
+          <p class="plan-desc">An advanced, high-scale digital platform featuring bespoke custom sections, integrations, and performance engineering.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>24,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Up to 15+ custom pages & landing sections</li>
+            <li>✓ Custom web app components & APIs</li>
+            <li>✓ Free premium domain + cloud CDN hosting (1 yr)</li>
+            <li>✓ Advanced multi-step lead qualification funnels</li>
+            <li>✓ Enterprise grade security & SSL certificate</li>
+            <li>✓ Full SEO architecture & schema JSON-LD</li>
+            <li>✓ Conversion rate optimization (CRO) setup</li>
+            <li>✓ 5 revision rounds</li>
+            <li>✓ 12–18 days delivery</li>
+          </ul>
+          <button class="btn btn-glass open-project-modal">Get Premium →</button>
+        </div>
+      </div>
+
+      <!-- Category 2: E-Commerce & Landing -->
+      <div id="cat-ecommerce" class="pricing-cards-grid pricing-category-view" style="display: none;">
+        <!-- Landing Page -->
+        <div class="pricing-card">
+          <h3 class="plan-title">High-Converting Landing Page</h3>
+          <p class="plan-desc">A single, laser-focused page engineered specifically for ad campaigns, product drops, and direct lead generation.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>3,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Single longform high-conversion page</li>
+            <li>✓ Persuasive sales copywriting structure</li>
+            <li>✓ Mobile-optimized quick form & WhatsApp click</li>
+            <li>✓ Free domain & hosting for 1 year</li>
+            <li>✓ Meta Pixel & Google Ads conversion tracking</li>
+            <li>✓ 3–5 days rapid delivery</li>
+          </ul>
+          <button class="btn btn-glass open-project-modal">Get Landing Page →</button>
+        </div>
+
+        <!-- Full E-Commerce Store -->
+        <div class="pricing-card popular">
+          <div class="popular-badge">FULL STORE</div>
+          <h3 class="plan-title">E-Commerce Web Store</h3>
+          <p class="plan-desc">A turnkey online store with catalog management, payment gateway, inventory, and order dispatching.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>9,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Up to 100 products initial catalog setup</li>
+            <li>✓ Razorpay / Stripe / PhonePe payment gateway</li>
+            <li>✓ Mobile-optimized shopping cart & checkout</li>
+            <li>✓ Automated customer invoices & email receipts</li>
+            <li>✓ Shipping fee & coupon discount logic</li>
+            <li>✓ 10–14 days delivery</li>
+          </ul>
+          <button class="btn btn-accent open-project-modal">Launch Online Store →</button>
+        </div>
+      </div>
+
+      <!-- Category 3: Marketing & Paid Ads -->
+      <div id="cat-marketing" class="pricing-cards-grid pricing-category-view" style="display: none;">
+        <div class="pricing-card">
+          <h3 class="plan-title">Paid Ads Campaign Setup</h3>
+          <p class="plan-desc">Comprehensive setup of Meta Ads or Google Ads campaigns with custom audience targeting and conversion tracking.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>7,499</div>
+            <span class="plan-term">Setup & launch sprint</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ Google Ads Search / Display or Meta Ads setup</li>
+            <li>✓ Pixel / Tag Manager conversion tracking</li>
+            <li>✓ Negative keyword audit & competitor analysis</li>
+            <li>✓ 4 high-converting ad copy variations</li>
+            <li>✓ Retargeting custom audience creation</li>
+          </ul>
+          <button class="btn btn-glass open-project-modal">Launch Ads →</button>
+        </div>
+
+        <div class="pricing-card popular">
+          <div class="popular-badge">GROWTH ENGINE</div>
+          <h3 class="plan-title">Social Media Growth</h3>
+          <p class="plan-desc">Monthly content strategy, graphic creation, viral shortform video reels, and active community engagement.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Monthly Retainer</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>12,999</div>
+            <span class="plan-term">Per month / Cancel anytime</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ 16 custom branded feed posts & carousels</li>
+            <li>✓ 8 high-engagement vertical Reels / Shorts</li>
+            <li>✓ Hashtag & audio trending research</li>
+            <li>✓ Caption copywriting & scheduled posting</li>
+            <li>✓ Monthly analytics & growth audit</li>
+          </ul>
+          <button class="btn btn-accent open-project-modal">Start Growth Pack →</button>
+        </div>
+      </div>
+
+      <!-- Category 4: Branding -->
+      <div id="cat-branding" class="pricing-cards-grid pricing-category-view" style="display: none;">
+        <div class="pricing-card popular">
+          <div class="popular-badge">IDENTITY SUITE</div>
+          <h3 class="plan-title">Complete Brand Identity</h3>
+          <p class="plan-desc">A unified visual foundation that sets your brand apart in competitive markets across India and globally.</p>
+          <div class="plan-price-box">
+            <span class="price-prefix">Starts From</span>
+            <div class="plan-amount"><span class="plan-currency">₹</span>9,999</div>
+            <span class="plan-term">One-time fixed cost</span>
+          </div>
+          <ul class="plan-features">
+            <li>✓ 3 distinct primary logo design concepts</li>
+            <li>✓ Secondary mark, favicon & monochrome lockups</li>
+            <li>✓ Curated brand color palette & typography guide</li>
+            <li>✓ Business card & letterhead stationery kit</li>
+            <li>✓ Social media avatar & banner kit</li>
+            <li>✓ Complete vector source files (AI, SVG, PNG)</li>
+          </ul>
+          <button class="btn btn-accent open-project-modal">Brand Your Business →</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Interactive Project Quote Calculator -->
+  <section class="section-padding" style="background: #0d0e14;" id="calculator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Instant Estimator</span>
+        <h2 class="section-title">Calculate Your Custom Project Estimate</h2>
+        <p class="section-subtitle">
+          Select the specifications you require and get an instant live price calculation in real time.
+        </p>
+      </div>
+
+      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 24px; padding: 3rem; max-width: 900px; margin: 0 auto; box-shadow: 0 25px 50px rgba(0,0,0,0.6);">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;">
+          <div>
+            <div class="form-group">
+              <label class="form-label">1. Select Base Digital Asset</label>
+              <select id="calcBaseAsset" class="form-control" style="background: #181924; color: #fff;">
+                <option value="3999" data-name="Landing Page">High-Converting Landing Page (₹3,999)</option>
+                <option value="6999" data-name="Starter Website">Starter Website (5 Pages) (₹6,999)</option>
+                <option value="14999" selected data-name="Business Flagship">Business Flagship (10 Pages) (₹14,999)</option>
+                <option value="9999" data-name="E-Commerce Store">E-Commerce Web Store (₹9,999)</option>
+                <option value="24999" data-name="Mobile Application">Mobile Application (iOS/Android) (₹24,999)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">2. Additional Custom Pages / Sections</label>
+              <select id="calcPages" class="form-control" style="background: #181924; color: #fff;">
+                <option value="0" selected>Included in Base Package (+₹0)</option>
+                <option value="1500">+3 Extra Custom Pages (+₹1,500)</option>
+                <option value="3000">+6 Extra Custom Pages (+₹3,000)</option>
+                <option value="5000">+10 Extra Custom Pages (+₹5,000)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">3. Performance & Marketing Add-ons</label>
+              <div style="display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.5rem;">
+                <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--text-secondary); cursor: pointer;">
+                  <input type="checkbox" id="addSeo" value="2999" checked>
+                  <span>Advanced SEO & Schema JSON-LD Setup (+₹2,999)</span>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--text-secondary); cursor: pointer;">
+                  <input type="checkbox" id="addCms" value="3499">
+                  <span>Custom Content Management (CMS) / Blog (+₹3,499)</span>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--text-secondary); cursor: pointer;">
+                  <input type="checkbox" id="addPayment" value="1999">
+                  <span>Payment Gateway (Razorpay/Stripe/UPI) (+₹1,999)</span>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.9rem; color: var(--text-secondary); cursor: pointer;">
+                  <input type="checkbox" id="addSpeed" value="1499" checked>
+                  <span>98+ Google PageSpeed Optimization (+₹1,499)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Total Calculation Display Card -->
+          <div style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-subtle); border-radius: 18px; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <span class="section-eyebrow">ESTIMATED INVESTMENT</span>
+              <div style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 800; color: #fff; margin: 0.5rem 0;" id="calcTotalDisplay">
+                ₹19,497
+              </div>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+                Estimated timeline: <strong id="calcTimelineDisplay" style="color: #10b981;">7–12 Days</strong>. Includes 1-year hosting, domain, SSL, and post-launch support.
+              </p>
+              <div style="border-top: 1px solid var(--border-subtle); padding-top: 1rem; font-size: 0.825rem; color: var(--text-secondary);">
+                ✓ Fixed price guarantee<br>
+                ✓ Written milestone agreement<br>
+                ✓ Dedicated Hazaribagh project coordinator
+              </div>
+            </div>
+
+            <button class="btn btn-primary open-project-modal" style="width: 100%; margin-top: 2rem;">
+              Book This Exact Scope ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">S</div>
+            <span>Syntrix</span>
+          </a>
+          <p>
+            Syntrix is an elite digital creative agency engineering high-performance websites, apps, and marketing funnels from Hazaribagh, Jharkhand.
+          </p>
+          <div class="footer-hq-badge">
+            <strong>Headquarters</strong>
+            Main Road, Hazaribagh, Jharkhand - 825301, India
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#web" class="footer-link">Website Design</a></li>
+            <li><a href="services.html#apps" class="footer-link">Mobile Apps</a></li>
+            <li><a href="services.html#branding" class="footer-link">Brand Identity</a></li>
+            <li><a href="services.html#ads" class="footer-link">Performance Ads</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Free Assets</h4>
+          <ul class="footer-links">
+            <li><a href="seo-checker.html" class="footer-link">Free SEO Checker</a></li>
+            <li><a href="invoice-generator.html" class="footer-link">Free Invoice Generator</a></li>
+            <li><a href="#calculator" class="footer-link">Quote Estimator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Syntrix</a></li>
+            <li><a href="work.html" class="footer-link">Our Work</a></li>
+            <li><a href="contact.html" class="footer-link">Contact & WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Syntrix Technologies. All rights reserved. Headquartered in Hazaribagh, Jharkhand.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Modal -->
+  <div id="startProjectModal" class="modal-backdrop">
+    <div class="modal-content">
+      <button id="closeStartProjectModal" class="modal-close">&times;</button>
+      <div style="text-align: center; margin-bottom: 1.75rem;">
+        <span class="section-eyebrow">START A PROJECT</span>
+        <h3 style="font-size: 1.75rem; color: #fff;">Let's Discuss Your Project Scope</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">Fill in your details for an immediate discussion with our Hazaribagh team.</p>
+      </div>
+
+      <div id="formSuccessMsg" style="display: none; background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; border-radius: 12px; padding: 1rem; color: #10b981; text-align: center; margin-bottom: 1.5rem; font-weight: 600;">
+        ✓ Your project brief has been received! Preparing proposal...
+      </div>
+
+      <form id="syntrixProjectForm">
+        <div class="form-group">
+          <label class="form-label">Your Name *</label>
+          <input type="text" id="clientName" class="form-control" placeholder="e.g. Rahul Sharma" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address *</label>
+          <input type="email" id="clientEmail" class="form-control" placeholder="e.g. rahul@company.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Service Needed *</label>
+          <select id="clientService" class="form-control" style="background: #181924; color: #fff;">
+            <option value="Website Development">Website Development</option>
+            <option value="Landing Page">High-Converting Landing Page</option>
+            <option value="E-Commerce Store">E-Commerce Web Store</option>
+            <option value="Branding & Identity">Branding & Logo</option>
+            <option value="Paid Performance Ads">Paid Ads</option>
+            <option value="SEO Optimization">SEO Ranking</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Project Details</label>
+          <textarea id="clientMessage" class="form-control" rows="3" placeholder="Tell us about your requirements..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Connect & Receive Quotation ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Live Dynamic Calculator Logic
+    function updateEstimate() {
+      const baseEl = document.getElementById('calcBaseAsset');
+      const pagesEl = document.getElementById('calcPages');
+      const addSeo = document.getElementById('addSeo');
+      const addCms = document.getElementById('addCms');
+      const addPayment = document.getElementById('addPayment');
+      const addSpeed = document.getElementById('addSpeed');
+      const totalEl = document.getElementById('calcTotalDisplay');
+      const timeEl = document.getElementById('calcTimelineDisplay');
+
+      if (!baseEl || !totalEl) return;
+
+      let total = parseInt(baseEl.value) || 0;
+      total += parseInt(pagesEl.value) || 0;
+
+      if (addSeo.checked) total += parseInt(addSeo.value);
+      if (addCms.checked) total += parseInt(addCms.value);
+      if (addPayment.checked) total += parseInt(addPayment.value);
+      if (addSpeed.checked) total += parseInt(addSpeed.value);
+
+      totalEl.textContent = '₹' + total.toLocaleString('en-IN');
+
+      if (baseEl.value === '3999') {
+        timeEl.textContent = '3–5 Days';
+      } else if (baseEl.value === '6999') {
+        timeEl.textContent = '5–7 Days';
+      } else if (baseEl.value === '14999') {
+        timeEl.textContent = '7–12 Days';
+      } else if (baseEl.value === '9999') {
+        timeEl.textContent = '10–14 Days';
+      } else {
+        timeEl.textContent = '15–25 Days';
+      }
+    }
+
+    document.querySelectorAll('#calcBaseAsset, #calcPages, #addSeo, #addCms, #addPayment, #addSpeed').forEach(el => {
+      el.addEventListener('change', updateEstimate);
+    });
+    updateEstimate();
+  </script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Work & Portfolio | Syntrix Digital Agency - Hazaribagh</title>
+  <meta name="description" content="Explore featured digital products, high-converting websites, mobile applications, and visual identities crafted by Syntrix Technologies, Hazaribagh, Jharkhand.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+
+  <!-- Ambient Glow -->
+  <div class="bg-glow-container">
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          <span>Syntrix</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="work.html" class="nav-link active">Work</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-dropdown">
+            <a href="#" class="nav-link">Assets <span>▾</span></a>
+            <div class="dropdown-menu">
+              <a href="seo-checker.html" class="dropdown-item">
+                <div class="dropdown-title">Free SEO Checker <span>⚡</span></div>
+                <div class="dropdown-desc">Audit page speed and search rankings.</div>
+              </a>
+              <a href="invoice-generator.html" class="dropdown-item">
+                <div class="dropdown-title">Free Invoice Generator <span>⚡</span></div>
+                <div class="dropdown-desc">Create professional PDF invoices.</div>
+              </a>
+            </div>
+          </li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="btn btn-primary open-project-modal">Start a Project ↗</button>
+          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileDrawer" class="modal-backdrop">
+    <div class="modal-content" style="max-width: 380px;">
+      <button id="closeDrawer" class="modal-close">&times;</button>
+      <div style="margin-bottom: 2rem;">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">S</div>
+          <span>Syntrix</span>
+        </a>
+      </div>
+      <ul style="list-style: none; display: flex; flex-direction: column; gap: 1.25rem;">
+        <li><a href="services.html" class="nav-link" style="font-size: 1.1rem;">Services</a></li>
+        <li><a href="work.html" class="nav-link" style="font-size: 1.1rem;">Our Work</a></li>
+        <li><a href="pricing.html" class="nav-link" style="font-size: 1.1rem;">Pricing</a></li>
+        <li><a href="about.html" class="nav-link" style="font-size: 1.1rem;">About Syntrix</a></li>
+        <li><a href="seo-checker.html" class="nav-link" style="font-size: 1.1rem;">Free SEO Checker</a></li>
+        <li><a href="invoice-generator.html" class="nav-link" style="font-size: 1.1rem;">Free Invoice Maker</a></li>
+        <li><a href="contact.html" class="nav-link" style="font-size: 1.1rem;">Contact Us</a></li>
+      </ul>
+      <div style="margin-top: 2rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">
+        <button class="btn btn-accent open-project-modal" style="width: 100%;">Start a Project</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" style="padding-bottom: 2rem;">
+    <div class="container">
+      <div class="hero-pill">
+        <span class="dot"></span>
+        <span>Proven Digital Track Record</span>
+      </div>
+
+      <h1 class="hero-title">
+        The Proof is in <span class="gradient-text">Our Work.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Every website, mobile application, and brand system we build is designed to solve complex business problems, engage target users, and generate measurable revenue.
+      </p>
+
+      <!-- Category Filter -->
+      <div class="portfolio-filters" style="margin-top: 2rem;">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Grid -->
+  <section class="section-padding" style="padding-top: 1rem;">
+    <div class="container">
+      <div class="portfolio-grid">
+        <!-- Project 1: Bloom Money -->
+        <article class="project-card" data-category="web" data-id="bloom-money">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80" alt="Bloom Money" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Bloom Money · Fintech</p>
+            <h3 class="project-heading">Empowering communities with rotational savings & financial tools.</h3>
+            <p class="project-summary">Modern user experience tailored for multi-currency transactions and transparent accountability.</p>
+            <div class="project-meta">
+              <span>Web Application</span>
+              <span>+42% Conversion Rate ↗</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Ship Track -->
+        <article class="project-card" data-category="mobile" data-id="ship-track">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Ship Track" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Ship Track · Logistics</p>
+            <h3 class="project-heading">Real-time shipment tracking and automated fleet dispatching.</h3>
+            <p class="project-summary">Sub-second telemetry tracking across thousands of cross-country transport routes.</p>
+            <div class="project-meta">
+              <span>iOS & Android App</span>
+              <span>1.5M Shipments Tracked ↗</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Gig Desk -->
+        <article class="project-card" data-category="web" data-id="gig-desk">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80" alt="Gig Desk" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Gig Desk · Entertainment SaaS</p>
+            <h3 class="project-heading">All-in-one portal to manage tours, venues, contracts, and payroll.</h3>
+            <p class="project-summary">Unified operational headquarters for musicians, agencies, and event coordinators.</p>
+            <div class="project-meta">
+              <span>SaaS Platform</span>
+              <span>450+ Major Tours ↗</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Villa Vault -->
+        <article class="project-card" data-category="ecommerce" data-id="villa-vault">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80" alt="Villa Vault" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Villa Vault · Luxury Hospitality</p>
+            <h3 class="project-heading">Discover and book the world's finest private villas with ease.</h3>
+            <p class="project-summary">High-touch reservation system with interactive 3D floorplans and concierge booking.</p>
+            <div class="project-meta">
+              <span>Luxury Booking Portal</span>
+              <span>3.8x Booking Value ↗</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5: Zenora Health -->
+        <article class="project-card" data-category="web" data-id="zenora-health">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Zenora Health" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Zenora Health · Medical AI</p>
+            <h3 class="project-heading">AI-driven predictive diagnostic portal and telehealth consultations.</h3>
+            <p class="project-summary">Secure HIPAA-compliant healthcare gateway connecting patients with medical specialists.</p>
+            <div class="project-meta">
+              <span>Healthcare Platform</span>
+              <span>85k+ Patients ↗</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6: Apex Pulse -->
+        <article class="project-card" data-category="ecommerce" data-id="apex-pulse">
+          <div class="project-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80" alt="Apex Pulse" class="project-img">
+          </div>
+          <div class="project-content">
+            <p class="project-category">Apex Pulse · Activewear Brand</p>
+            <h3 class="project-heading">High-performance sports apparel store built for hyper-growth.</h3>
+            <p class="project-summary">Headless Shopify Plus architecture delivering sub-second page transitions and 3D preview.</p>
+            <div class="project-meta">
+              <span>Headless E-Commerce</span>
+              <span>+310% Revenue ↗</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Callout -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 20px; padding: 3rem; text-align: center; margin-top: 4rem;">
+        <h3 style="font-size: 1.75rem; color: #fff; margin-bottom: 0.75rem;">Your Project Belongs Here Next</h3>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem;">
+          Whether you require a complete digital brand overhaul, an enterprise web application, or a high-velocity e-commerce portal, we bring your vision to life.
+        </p>
+        <button class="btn btn-primary open-project-modal">Kickstart Your Project ↗</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Inspector Modal -->
+  <div id="projectModal" class="modal-backdrop">
+    <div class="modal-content" style="max-width: 720px;">
+      <button id="closeProjectModal" class="modal-close">&times;</button>
+      <div style="border-radius: 14px; overflow: hidden; height: 260px; margin-bottom: 1.5rem;">
+        <img id="modalProjectImg" src="" alt="Project Preview" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <span id="modalProjectCategory" style="font-size: 0.8rem; font-weight: 700; color: #818cf8; text-transform: uppercase;"></span>
+      <h3 id="modalProjectTitle" style="font-size: 1.5rem; color: #fff; margin: 0.5rem 0 1rem;"></h3>
+      <p id="modalProjectDesc" style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;"></p>
+      <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1rem; margin-bottom: 1.5rem;">
+        <div style="font-size: 0.8rem; font-weight: 700; color: #10b981; margin-bottom: 0.25rem;">KEY PERFORMANCE IMPACT</div>
+        <div id="modalProjectStats" style="color: #fff; font-weight: 600; font-size: 0.95rem;"></div>
+      </div>
+      <button class="btn btn-primary open-project-modal" style="width: 100%;">Build Similar Project with Syntrix ↗</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">S</div>
+            <span>Syntrix</span>
+          </a>
+          <p>Syntrix is an elite digital creative agency engineering high-performance websites, custom apps, and growth ecosystems from Hazaribagh, Jharkhand.</p>
+          <div class="footer-hq-badge">
+            <strong>Headquarters</strong>
+            Syntrix Technologies, Main Road, Hazaribagh, Jharkhand - 825301, India
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#web" class="footer-link">Website Design</a></li>
+            <li><a href="services.html#apps" class="footer-link">Mobile Apps</a></li>
+            <li><a href="services.html#branding" class="footer-link">Brand Identity</a></li>
+            <li><a href="services.html#ads" class="footer-link">Paid Ads</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Free Assets</h4>
+          <ul class="footer-links">
+            <li><a href="seo-checker.html" class="footer-link">Free SEO Checker</a></li>
+            <li><a href="invoice-generator.html" class="footer-link">Free Invoice Generator</a></li>
+            <li><a href="pricing.html#calculator" class="footer-link">Quote Estimator</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">About Syntrix</a></li>
+            <li><a href="pricing.html" class="footer-link">Pricing Plans</a></li>
+            <li><a href="contact.html" class="footer-link">Contact & WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Syntrix Technologies. All rights reserved. Headquartered in Hazaribagh, Jharkhand.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Modal -->
+  <div id="startProjectModal" class="modal-backdrop">
+    <div class="modal-content">
+      <button id="closeStartProjectModal" class="modal-close">&times;</button>
+      <div style="text-align: center; margin-bottom: 1.75rem;">
+        <span class="section-eyebrow">START A PROJECT</span>
+        <h3 style="font-size: 1.75rem; color: #fff;">Let's Build Something Exceptional</h3>
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">Fill in your details and our Hazaribagh team will reach out with a custom proposal.</p>
+      </div>
+
+      <div id="formSuccessMsg" style="display: none; background: rgba(16, 185, 129, 0.15); border: 1px solid #10b981; border-radius: 12px; padding: 1rem; color: #10b981; text-align: center; margin-bottom: 1.5rem; font-weight: 600;">
+        ✓ Your project brief has been received! Preparing proposal...
+      </div>
+
+      <form id="syntrixProjectForm">
+        <div class="form-group">
+          <label class="form-label">Your Name *</label>
+          <input type="text" id="clientName" class="form-control" placeholder="e.g. Rahul Sharma" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address *</label>
+          <input type="email" id="clientEmail" class="form-control" placeholder="e.g. rahul@company.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Service Needed *</label>
+          <select id="clientService" class="form-control" style="background: #181924; color: #fff;">
+            <option value="Website Development">Website Development</option>
+            <option value="Mobile App Development">Mobile App Development</option>
+            <option value="Branding & Identity">Branding & Identity</option>
+            <option value="Paid Performance Ads">Paid Performance Ads</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Project Details</label>
+          <textarea id="clientMessage" class="form-control" rows="3" placeholder="Tell us about your requirements..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Connect & Receive Quotation ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
